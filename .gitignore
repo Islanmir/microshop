@@ -1,0 +1,31 @@
+# .NET
+bin/
+obj/
+*.user
+*.vspscc
+*.suo
+*.cache
+*.dbmdl
+*.jfm
+*.pdb
+*.publish.xml
+*.docstates
+*.userosscache
+*.ncrunchsolution
+*.ncrunchproject
+project.lock.json
+project.fragment.lock.json
+artifacts/
+node_modules/
+.vs/
+.idea/
+*.swp
+*.tmp
+*.bak
+*.log
+*.db
+.env
+
+# Ignore Rider / VS Code
+.vscode/
+.idea/
